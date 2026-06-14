@@ -1,0 +1,801 @@
+student_id,subject,question,answer,expected_level,date
+STU0001,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0001,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0001,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0001,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0002,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0002,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0002,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0002,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0003,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0003,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0003,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0003,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0004,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0004,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0004,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0004,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0005,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0005,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0005,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0005,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0006,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0006,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0006,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0006,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0007,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0007,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0007,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0007,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0008,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0008,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0008,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0008,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0009,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0009,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0009,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0009,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0010,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0010,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0010,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0010,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0011,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0011,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0011,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0011,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0012,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0012,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0012,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0012,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0013,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0013,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0013,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0013,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0014,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0014,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0014,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0014,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0015,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0015,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0015,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0015,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0016,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0016,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0016,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0016,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0017,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0017,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0017,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0017,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0018,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0018,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0018,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0018,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0019,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0019,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0019,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0019,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0020,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0020,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0020,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0020,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0021,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0021,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0021,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0021,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0022,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0022,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0022,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0022,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0023,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0023,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0023,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0023,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0024,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0024,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0024,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0024,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0025,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0025,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0025,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0025,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0026,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0026,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0026,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0026,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0027,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0027,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0027,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0027,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0028,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0028,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0028,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0028,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0029,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0029,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0029,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0029,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0030,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0030,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0030,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0030,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0031,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0031,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0031,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0031,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0032,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0032,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0032,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0032,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0033,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0033,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0033,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0033,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0034,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0034,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0034,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0034,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0035,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0035,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0035,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0035,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0036,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0036,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0036,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0036,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0037,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0037,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0037,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0037,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0038,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0038,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0038,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0038,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0039,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0039,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0039,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0039,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0040,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0040,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0040,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0040,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0041,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0041,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0041,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0041,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0042,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0042,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0042,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0042,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0043,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0043,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0043,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0043,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0044,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0044,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0044,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0044,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0045,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0045,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0045,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0045,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0046,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0046,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0046,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0046,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0047,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0047,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0047,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0047,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0048,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0048,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0048,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0048,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0049,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0049,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0049,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0049,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0050,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0050,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0050,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0050,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0051,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0051,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0051,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0051,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0052,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0052,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0052,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0052,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0053,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0053,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0053,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0053,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0054,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0054,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0054,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0054,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0055,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0055,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0055,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0055,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0056,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0056,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0056,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0056,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0057,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0057,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0057,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0057,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0058,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0058,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0058,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0058,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0059,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0059,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0059,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0059,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0060,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0060,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0060,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0060,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0061,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0061,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0061,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0061,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0062,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0062,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0062,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0062,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0063,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0063,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0063,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0063,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0064,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0064,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0064,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0064,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0065,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0065,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0065,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0065,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0066,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0066,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0066,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0066,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0067,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0067,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0067,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0067,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0068,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0068,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0068,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0068,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0069,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0069,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0069,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0069,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0070,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0070,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0070,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0070,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0071,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0071,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0071,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0071,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0072,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0072,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0072,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0072,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0073,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0073,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0073,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0073,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0074,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0074,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0074,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0074,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0075,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0075,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0075,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0075,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0076,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0076,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0076,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0076,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0077,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0077,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0077,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0077,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0078,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0078,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0078,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0078,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0079,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0079,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0079,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0079,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0080,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0080,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0080,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0080,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0081,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0081,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0081,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0081,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0082,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0082,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0082,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0082,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0083,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0083,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0083,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0083,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0084,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0084,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0084,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0084,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0085,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0085,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0085,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0085,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0086,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0086,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0086,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0086,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0087,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0087,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0087,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0087,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0088,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0088,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0088,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0088,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0089,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0089,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0089,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0089,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0090,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0090,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0090,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0090,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0091,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0091,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0091,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0091,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0092,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0092,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0092,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0092,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0093,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0093,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0093,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0093,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0094,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0094,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0094,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0094,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0095,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0095,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0095,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0095,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0096,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0096,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0096,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0096,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0097,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0097,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0097,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0097,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0098,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0098,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0098,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0098,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0099,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0099,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0099,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0099,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0100,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0100,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0100,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0100,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0101,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0101,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0101,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0101,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0102,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0102,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0102,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0102,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0103,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0103,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0103,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0103,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0104,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0104,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0104,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0104,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0105,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0105,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0105,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0105,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0106,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0106,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0106,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0106,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0107,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0107,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0107,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0107,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0108,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0108,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0108,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0108,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0109,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0109,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0109,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0109,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0110,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0110,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0110,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0110,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0111,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0111,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0111,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0111,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0112,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0112,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0112,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0112,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0113,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0113,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0113,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0113,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0114,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0114,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0114,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0114,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0115,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0115,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0115,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0115,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0116,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0116,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0116,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0116,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0117,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0117,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0117,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0117,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0118,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0118,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0118,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0118,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0119,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0119,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0119,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0119,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0120,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0120,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0120,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0120,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0121,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0121,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0121,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0121,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0122,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0122,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0122,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0122,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0123,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0123,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0123,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0123,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0124,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0124,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0124,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0124,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0125,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0125,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0125,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0125,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0126,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0126,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0126,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0126,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0127,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0127,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0127,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0127,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0128,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0128,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0128,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0128,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0129,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0129,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0129,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0129,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0130,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0130,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0130,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0130,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0131,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0131,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0131,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0131,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0132,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0132,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0132,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0132,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0133,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0133,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0133,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0133,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0134,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0134,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0134,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0134,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0135,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0135,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0135,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0135,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0136,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0136,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0136,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0136,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0137,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0137,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0137,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0137,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0138,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0138,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0138,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0138,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0139,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0139,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0139,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0139,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0140,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0140,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0140,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0140,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0141,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0141,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0141,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0141,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0142,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0142,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0142,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0142,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0143,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0143,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0143,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0143,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0144,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0144,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0144,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0144,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0145,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0145,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0145,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0145,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0146,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0146,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0146,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0146,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0147,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0147,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0147,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0147,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0148,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0148,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0148,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0148,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0149,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0149,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0149,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0149,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0150,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0150,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0150,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0150,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0151,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0151,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0151,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0151,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0152,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0152,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0152,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0152,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0153,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0153,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0153,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0153,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0154,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0154,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0154,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0154,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0155,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0155,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0155,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0155,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0156,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0156,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0156,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0156,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0157,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0157,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0157,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0157,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0158,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0158,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0158,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0158,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0159,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0159,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0159,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0159,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0160,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0160,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0160,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0160,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0161,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0161,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0161,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0161,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0162,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0162,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0162,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0162,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0163,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0163,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0163,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0163,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0164,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0164,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0164,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0164,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0165,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0165,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0165,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0165,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0166,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0166,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0166,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0166,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0167,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0167,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0167,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0167,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0168,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0168,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0168,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0168,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0169,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0169,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0169,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0169,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0170,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0170,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0170,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0170,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0171,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0171,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0171,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0171,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0172,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0172,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0172,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0172,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0173,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0173,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0173,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0173,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0174,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0174,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0174,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0174,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0175,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0175,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0175,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0175,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0176,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0176,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0176,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0176,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0177,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0177,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0177,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0177,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0178,Science,What is photosynthesis?,Photosynthesis is done by plants.,weak,2026-02-01
+STU0178,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0178,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0178,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0179,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0179,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0179,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0179,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0180,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0180,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0180,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0180,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0181,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0181,Math,Explain the Pythagorean theorem.,Something about triangles.,weak,2026-02-01
+STU0181,Computer Science,What is machine learning?,Machine learning is AI.,weak,2026-02-01
+STU0181,English,What is a metaphor? Give an example.,Metaphor is a comparison.,weak,2026-02-01
+STU0182,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0182,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0182,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0182,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0183,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0183,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0183,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0183,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0184,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0184,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0184,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0184,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0185,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0185,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0185,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0185,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0186,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0186,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0186,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0186,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0187,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0187,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0187,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0187,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0188,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0188,Math,Explain the Pythagorean theorem.,It defines the relationship between the three sides of a right-angled triangle where c is the hypotenuse.,strong,2026-02-01
+STU0188,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0188,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0189,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0189,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0189,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0189,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0190,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0190,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0190,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0190,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0191,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0191,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0191,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0191,English,What is a metaphor? Give an example.,It is a comparison without like or as. Example: The world is a stage.,average,2026-02-01
+STU0192,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0192,Math,Explain the Pythagorean theorem.,a squared plus b squared equals c squared in a right triangle.,average,2026-02-01
+STU0192,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0192,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0193,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0193,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0193,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0193,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0194,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0194,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0194,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0194,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0195,Science,What is photosynthesis?,Plants make food using sunlight and water.,average,2026-02-01
+STU0195,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0195,Computer Science,What is machine learning?,Machine learning is when computers learn from data.,average,2026-02-01
+STU0195,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0196,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0196,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0196,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0196,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
+STU0197,Science,What is photosynthesis?,Photosynthesis is the process by which green plants convert sunlight CO2 and water into glucose and oxygen using chlorophyll.,strong,2026-02-01
+STU0197,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0197,Computer Science,What is machine learning?,It involves training models on datasets to recognize patterns and improve performance automatically.,strong,2026-02-01
+STU0197,English,What is a metaphor? Give an example.,Metaphors assert that one thing is another to highlight similarity. Example: Time is money.,strong,2026-02-01
+STU0198,Science,What is photosynthesis?,Photosynthesis is when plants use sun to make food and release oxygen.,average,2026-02-01
+STU0198,Math,Explain the Pythagorean theorem.,It is a formula for right triangles.,average,2026-02-01
+STU0198,Computer Science,What is machine learning?,It is a type of AI that learns from examples.,average,2026-02-01
+STU0198,English,What is a metaphor? Give an example.,A metaphor compares two things. Example: He is a lion.,average,2026-02-01
+STU0199,Science,What is photosynthesis?,Plants eat sunlight.,weak,2026-02-01
+STU0199,Math,Explain the Pythagorean theorem.,It is a math formula.,weak,2026-02-01
+STU0199,Computer Science,What is machine learning?,Computers learning things.,weak,2026-02-01
+STU0199,English,What is a metaphor? Give an example.,It is used in poems.,weak,2026-02-01
+STU0200,Science,What is photosynthesis?,It is a biological process where plants use solar energy to synthesize food from carbon dioxide and water.,strong,2026-02-01
+STU0200,Math,Explain the Pythagorean theorem.,The Pythagorean theorem states that in a right triangle the square of the hypotenuse equals the sum of squares of the other two sides.,strong,2026-02-01
+STU0200,Computer Science,What is machine learning?,Machine learning is a subset of AI where algorithms learn patterns from data to make predictions without being explicitly programmed.,strong,2026-02-01
+STU0200,English,What is a metaphor? Give an example.,A metaphor is a figure of speech that directly compares two unlike things without using like or as. Example: Life is a journey.,strong,2026-02-01
